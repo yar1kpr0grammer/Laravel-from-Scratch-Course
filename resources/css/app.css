@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+}
+input {
+    @apply border-1 border-neutral-400 rounded px-1;
+}
+h1 {
+    @apply text-3xl font-bold pt-2 pb-3;
+}
+h2 {
+    @apply text-2xl font-bold pt-2 pb-3;
+}
+
+button {
+    @apply bg-neutral-300 rounded cursor-pointer active:bg-neutral-400 hover:bg-neutral-100 transition-[0.15s] px-3 py-1;
+}
